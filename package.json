@@ -20,7 +20,7 @@
     "mermaid": "12.2.0"
   },
   "devDependencies": {
-    "hast-util-from-html": "^2.0.3"
+    "hast-util-from-html": "^2.1.0"
   },
   "packageManager": "pnpm@9.15.9"
 }
